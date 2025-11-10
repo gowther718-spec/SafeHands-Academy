@@ -1,0 +1,94 @@
+<!doctype html>
+<html>
+	
+<head>
+	<meta charset="UTF-8">
+	<title>SafeHands Academy</title>
+
+	<link href="style.css" rel="stylesheet" type="text/css" />
+
+	<link href="https://fonts.googleapis.com/css?family=Raleway" rel="stylesheet">
+
+
+
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+	
+<header>
+	<i class="fa-solid fa-hand-holding-heart"></i>   SafeHands Academy
+</header>
+	
+<nav>
+	<ul>
+	  <li><a  href="index.html" >Home</a></li>
+	  <li><a  href="about_us.html" >About Us</a></li>
+	  <li><a  href="products.html" >Products</a></li>
+	  <li><a  href="policy.html" >Service Policy</a></li>
+	  <li><a  href="contact_us.html" >Contact Us</a></li>
+	</ul>
+</nav>
+
+
+<main>
+	
+	<h2>Product Detail</h2>
+
+	<div class="product-detail-container">
+		<div id="p_detail_img">
+			<img src="images/products/m1.jpg" width="400" height="500" alt="Product Image" />
+		</div>
+		<div id="p_detail_pad">
+			<p><strong>Name</strong> <br />
+			  <strong>Label</strong> <br />
+			  <strong>Gender</strong> <br />
+			  <strong>Size</strong> <br />
+			  <strong>Price</strong> <br />
+			  <strong>Description</strong> </p>
+
+			<form id="form2" name="form2" method="post" action="products_cart.html">
+			  <br>
+			  <p><strong>Quantity</strong>
+				<label>
+				<input name="quantity" type="text" id="quantity" size="5" />
+				</label>
+				<label>
+				<input type="submit" name="button2" id="button2" value="Add to Cart" />
+				</label>
+				<input name="id" type="hidden" id="id" value="<?php echo $row_theProduct['id']; ?>" />
+			  </p>
+			</form>
+		</div>
+	</div>
+
+	<br>
+	
+</main>
+
+
+	
+	<footer>
+		
+		<p>&copy; All rights reservered 202x, ACT, 202444558, BrihamGalan</p>
+		
+		<a href="#" class = "social-media-icon"><i class="fa-brands fa-facebook"></i></a>
+		<a href="#" class = "social-media-icon"><i class="fa-brands fa-x-twitter"></i></a>
+		<a href="#" class = "social-media-icon"><i class="fa-brands fa-instagram"></i></a>
+		<a href="#" class = "social-media-icon"><i class="fa-brands fa-google-plus"></i></a>
+		<a href="#" class = "social-media-icon"><i class="fa-brands fa-linkedin"></i></a>
+		<a href="#" class = "social-media-icon"><i class="fa-brands fa-youtube"></i></a>
+		<a href="#" class = "social-media-icon"><i class="fa-brands fa-pinterest"></i></a>
+		<a href="#" class = "social-media-icon"><i class="fa-brands fa-flickr"></i></a>
+		
+
+	</footer>
+
+
+
+
+
+</body>
+</html>
+
